@@ -1,0 +1,10 @@
+# 统一换行，避免 Windows 提交后整份文件都显示改动
+* text=auto eol=lf
+
+# 批处理必须保持 CRLF，否则 cmd 解析会出问题
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制
+*.exe binary
+*.zip binary
