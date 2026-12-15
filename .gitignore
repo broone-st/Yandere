@@ -1,0 +1,21 @@
+# 私钥绝对不能被提交，这是最重要的一条
+*.key
+*.pub
+!templates/
+
+# 构建产物
+yd.exe
+*.exe
+# 例外：内存执行助手是 go:embed 的目标，没有它们编译不过。
+# 它们是本仓库源码的产物，用 scripts/build-helpers.sh 可重新生成。
+!internal/deliver/assets/*.exe
+
+# 测试与临时产物
+_t/
+_bench/
+_dlv/
+_yanzheng/
+*.yd
+*.yd.part
+*.yd.hbc
+*.log
