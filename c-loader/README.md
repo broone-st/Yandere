@@ -210,6 +210,6 @@ build_test.bat  编译自测
 
 ## 许可
 
-源码公开，按「基于 PolyForm Noncommercial License 1.0.0 修改的许可」授权：
-可以阅读、修改、自用、给朋友用；**不能拿去卖钱**。完整条款见 [LICENSE](LICENSE)，
-背景说明见 [开源声明.md](开源声明.md)。
+以 **Apache License 2.0** 授权，可以阅读、修改、自用、商用。
+完整条款见 [LICENSE](../LICENSE)，背景说明见 [开源声明.md](../开源声明.md)。
+
